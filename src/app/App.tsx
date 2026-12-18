@@ -10,24 +10,24 @@ function TopBar() {
 
 function ColLeft() {
   return (
-      <section className={styles.colLeft}>
-        Structure
+      <section aria-labelledby="title-section-structure" className={styles.colLeft}>
+          <h2 id="title-section-structure">Structure</h2>
       </section>
   )
 }
 
 function ColMiddle() {
   return (
-      <section className={styles.colMiddle}>
-        Aperçu
+      <section aria-labelledby="title-section-preview" className={styles.colMiddle}>
+        <h2 id="title-section-preview">Aperçu</h2>
       </section>
   )
 }
 
 function ColRight() {
   return (
-      <section className={styles.colRight}>
-        Propriétés
+      <section aria-labelledby="title-section-properties" className={styles.colRight}>
+        <h2 id="title-section-properties">Propriétés</h2>
       </section>
   )
 }
@@ -35,11 +35,11 @@ function ColRight() {
 function App() {
   return (
       <>
-          <TopBar></TopBar>
+          <TopBar/>
           <main className={styles.columns}>
-              <ColLeft></ColLeft>
-              <ColMiddle></ColMiddle>
-              <ColRight></ColRight>
+              <ColLeft/>
+              <ColMiddle/>
+              <ColRight/>
           </main>
       </>
   )
