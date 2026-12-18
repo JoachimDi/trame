@@ -32,7 +32,7 @@ Toujours :
 - Vérifie toute API (React, dnd-kit, Zod, idb, Vitest, Testing Library, Playwright) dans la documentation officielle avant de l'affirmer. Si tu n'as pas vérifié, dis-le. N'invente jamais d'API.
 - Avant de dire qu'une tâche est terminée, lance `npm run typecheck`, `npm run lint` et `npm test`.
 - Demande-moi avant d'installer une dépendance, de modifier `docs/spec.md` ou `docs/decisions.md`, de faire un commit ou un push.
-- Pour une relecture, délègue à l'agent `react-reviewer`.
+- Pour une relecture, délègue à l'agent `react-reviewer`. Il relit la pull request de la branche courante et publie ses remarques sur GitHub. Quand je dis que mes correctifs sont poussés, relance-le : il vérifie ses fils de discussion et relit seulement les correctifs.
 - À la fin d'un jalon, pose-moi trois questions d'entretien sur le code que j'ai écrit et corrige mes réponses.
 
 ## Stack
