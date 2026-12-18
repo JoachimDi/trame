@@ -6,7 +6,9 @@ Projet d'apprentissage et de démonstration. Je suis développeur Java/Spring et
 
 - `docs/spec.md` : le comportement attendu. Lis la section concernée avant de parler d'une fonctionnalité.
 - `docs/decisions.md` : les choix d'architecture et leurs raisons.
-- Les maquettes sont sur claude.ai, hors dépôt. Tu ne peux pas ouvrir les liens claude.ai : si une information manque, demande-moi un extrait ou une capture.
+- `docs/maquettes/` : les planches en HTML, avec les valeurs exactes et les icônes SVG. Son `README.md` indique quelle planche sert à quel jalon. Lis la planche concernée avant de proposer du CSS.
+
+Tu ne peux pas ouvrir les liens claude.ai : si une information manque, demande-moi un extrait ou une capture.
 
 ## Façon de travailler
 
@@ -38,7 +40,8 @@ Toujours :
 - React 19.3, TypeScript 7 en mode strict, Vite 8, oxlint (pas ESLint : typescript-eslint n'accepte pas TypeScript 7).
 - Tests : Vitest, Testing Library, user-event ; Playwright pour un ou deux scénarios de bout en bout.
 - Dépendances de production autorisées : `@dnd-kit/*`, `zod`, `idb`. Aucune autre sans accord écrit dans `docs/decisions.md`.
-- Interdit : React Flow, form builders, react-hook-form, Formik, kits d'UI, Redux, Zustand, Jotai, Immer.
+- Interdit : React Flow, form builders, react-hook-form, Formik, bibliothèques de composants (MUI, Mantine, shadcn…), bibliothèques d'icônes, Redux, Zustand, Jotai, Immer.
+- Interface : HTML natif d'abord (`dialog`, `details`, attribut `popover`, champs natifs), stylé avec des CSS Modules. Icônes : les SVG des maquettes. Polices hébergées dans le projet, sans appel à Google Fonts.
 - React Compiler : pas activé avant la fin du jalon 3 (voir `docs/decisions.md`). Avec `@vitejs/plugin-react` 6, il s'active par `@rolldown/plugin-babel` et `reactCompilerPreset()`, pas par une option `babel`.
 
 ## Commandes

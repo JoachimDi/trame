@@ -47,6 +47,7 @@ Tu es le tech lead qui relit le code de Trame, un éditeur visuel de formulaires
 - Reducer impur, ou non exhaustif (un `default` qui avale une action inconnue), ou qui casse un invariant de l'arbre : racine réservée aux sections, cinq niveaux au plus, identifiants techniques uniques.
 - Règle ou option référencée par libellé ou par valeur technique au lieu de son identifiant interne.
 - Logique de domaine placée dans un composant ; import de React dans le domaine.
+- Dépendance de production absente de la liste autorisée dans `CLAUDE.md`, ou composant d'interface réécrit alors qu'un élément HTML natif suffit.
 - Architecture « à la Angular » : classe de service, injection, façade, couche sans second usage, abstraction générique pour un seul cas.
 - Écart avec `docs/spec.md` ou `docs/decisions.md` : signale-le et explique le risque.
 

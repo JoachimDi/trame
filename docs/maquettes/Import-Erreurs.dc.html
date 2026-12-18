@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Trame, erreurs d'import</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&amp;family=Public+Sans:wght@400;600;700;800&amp;display=swap">
+<style>
+body { margin: 0; }
+button, input, select, textarea { font-family: inherit; color: inherit; letter-spacing: inherit; }
+select, input[type="radio"], input[type="checkbox"] { -webkit-appearance: none; appearance: none; }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #1B4DD1; outline-offset: 2px; }
+</style>
+</helmet>
+<div style="width: 1592px; height: 560px; box-sizing: border-box; overflow: hidden; display: flex; flex-direction: column; background: #EDF1EF; color: #17211E; font-family: 'Public Sans', 'Libre Franklin', Arial, sans-serif; font-size: 13px; line-height: 20px;">
+<main style="box-sizing: border-box; width: 1592px; height: 560px; padding: 32px; display: flex; align-items: stretch; gap: 32px">
+  <div style="flex: none; width: 488px; display: flex; flex-direction: column; gap: 12px">
+    <p style="margin: 0; font-size: 13px; line-height: 20px; font-weight: 600">JSON illisible</p>
+    <div style="flex: 1 1 auto; box-sizing: border-box; padding: 24px; background: rgba(23, 33, 30, 0.4)">
+  <section role="dialog" aria-modal="true" aria-labelledby="dlg-json" style="box-sizing: border-box; width: 440px; padding: 24px; display: flex; flex-direction: column; gap: 16px; border: 1px solid #75837E; border-radius: 4px; background: #FFFFFF; box-shadow: 0 4px 12px rgba(23, 33, 30, 0.28)">
+    <h2 id="dlg-json" style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 700">Impossible d'importer ce fichier</h2>
+    <p style="margin: 0; font-size: 13px; line-height: 20px; text-wrap: pretty;"><code style="font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 13px">declaration-de-sinistre-habitation.json</code> n'est pas un JSON valide. Erreur de syntaxe ligne 246, colonne 17 :</p>
+    <figure aria-label="Extrait du fichier, lignes 244 à 246" style="margin: 0; padding: 4px 0; border: 1px solid #CBD3D0; border-radius: 2px; font-size: 13px; line-height: 20px;">
+      <div style="display: flex; height: 20px;"><span aria-hidden="true" style="flex: none; box-sizing: border-box; width: 48px; padding-right: 12px; text-align: right; color: #52605B; border-right: 1px solid #CBD3D0">244</span><code style="flex: 1 1 0; min-width: 0; padding-left: 12px; font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; white-space: pre; overflow: hidden">        <span style="color: #52605B">&quot;champ&quot;</span><span style="color: #52605B">:</span> &quot;typeDeSinistre&quot;<span style="color: #52605B">,</span></code></div><div style="display: flex; height: 20px;"><span aria-hidden="true" style="flex: none; box-sizing: border-box; width: 48px; padding-right: 12px; text-align: right; color: #52605B; border-right: 1px solid #CBD3D0">245</span><code style="flex: 1 1 0; min-width: 0; padding-left: 12px; font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; white-space: pre; overflow: hidden">        <span style="color: #52605B">&quot;operateur&quot;</span><span style="color: #52605B">:</span> &quot;estEgalA&quot;</code></div><div style="display: flex; height: 20px; background: #FCEBE9;"><span aria-hidden="true" style="flex: none; box-sizing: border-box; width: 48px; padding-right: 12px; text-align: right; color: #B3261E; font-weight: 600; border-right: 1px solid #CBD3D0">246</span><code style="flex: 1 1 0; min-width: 0; padding-left: 12px; font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; white-space: pre; overflow: hidden">        <span style="color: #52605B">&quot;valeur&quot;</span><span style="color: #52605B">:</span> &quot;vol&quot;</code></div>
+    </figure>
+    <p style="margin: 0; font-size: 13px; line-height: 20px; text-wrap: pretty;">Le formulaire en cours n'a pas changé.</p>
+    <div style="margin-top: 8px; display: flex; justify-content: flex-end; gap: 8px"><button type="button" style="box-sizing: border-box; display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 2px; font-size: 13px; line-height: 20px; font-weight: 600; white-space: nowrap; border: 1px solid #75837E; background: #FFFFFF; cursor: pointer;"><span>Fermer</span></button><button type="button" style="box-sizing: border-box; display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 2px; font-size: 13px; line-height: 20px; font-weight: 600; white-space: nowrap; border: 1px solid #0B6B57; background: #0B6B57; color: #FFFFFF; cursor: pointer;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: currentColor; "><path d="M8 2.5v7M5 6.5l3 3 3-3M2.5 10.5v3h11v-3"/></svg><span>Choisir un autre fichier</span></button></div>
+  </section>
+    </div>
+  </div>
+  <div style="flex: none; width: 488px; display: flex; flex-direction: column; gap: 12px">
+    <p style="margin: 0; font-size: 13px; line-height: 20px; font-weight: 600">JSON valide, mais pas créé par Trame</p>
+    <div style="flex: 1 1 auto; box-sizing: border-box; padding: 24px; background: rgba(23, 33, 30, 0.4)">
+  <section role="dialog" aria-modal="true" aria-labelledby="dlg-trame" style="box-sizing: border-box; width: 440px; padding: 24px; display: flex; flex-direction: column; gap: 16px; border: 1px solid #75837E; border-radius: 4px; background: #FFFFFF; box-shadow: 0 4px 12px rgba(23, 33, 30, 0.28)">
+    <h2 id="dlg-trame" style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 700">Ce fichier ne vient pas de Trame</h2>
+    <p style="margin: 0; font-size: 13px; line-height: 20px; text-wrap: pretty;"><code style="font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 13px">schema-sinistre.json</code> est un JSON valide, mais il ne contient pas la clé <code style="font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 13px">x-trame</code>, nécessaire pour reconstruire le formulaire.</p>
+    <p style="margin: 0; font-size: 13px; line-height: 20px; text-wrap: pretty;">Trame importe uniquement les fichiers créés par Exporter. Le formulaire en cours n'a pas changé.</p>
+    <div style="margin-top: 8px; display: flex; justify-content: flex-end; gap: 8px"><button type="button" style="box-sizing: border-box; display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 2px; font-size: 13px; line-height: 20px; font-weight: 600; white-space: nowrap; border: 1px solid #75837E; background: #FFFFFF; cursor: pointer;"><span>Fermer</span></button><button type="button" style="box-sizing: border-box; display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 2px; font-size: 13px; line-height: 20px; font-weight: 600; white-space: nowrap; border: 1px solid #0B6B57; background: #0B6B57; color: #FFFFFF; cursor: pointer;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: currentColor; "><path d="M8 2.5v7M5 6.5l3 3 3-3M2.5 10.5v3h11v-3"/></svg><span>Choisir un autre fichier</span></button></div>
+  </section>
+    </div>
+  </div>
+  <div style="flex: none; width: 488px; display: flex; flex-direction: column; gap: 12px">
+    <p style="margin: 0; font-size: 13px; line-height: 20px; font-weight: 600">Règle qui pointe vers un champ absent</p>
+    <div style="flex: 1 1 auto; box-sizing: border-box; padding: 24px; background: rgba(23, 33, 30, 0.4)">
+  <section role="dialog" aria-modal="true" aria-labelledby="dlg-probleme" style="box-sizing: border-box; width: 440px; padding: 24px; display: flex; flex-direction: column; gap: 16px; border: 1px solid #75837E; border-radius: 4px; background: #FFFFFF; box-shadow: 0 4px 12px rgba(23, 33, 30, 0.28)">
+    <h2 id="dlg-probleme" style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 700">Remplacer le formulaire actuel ?</h2>
+    <div style="padding: 12px; display: flex; flex-direction: column; gap: 4px; border: 1px solid #CBD3D0; border-radius: 2px">
+      <p style="margin: 0; display: flex; align-items: center; gap: 8px; font-size: 13px; line-height: 20px;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #52605B; "><path d="M8 2.5v7M5 6.5l3 3 3-3M2.5 10.5v3h11v-3"/></svg><code style="font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 13px">declaration-de-sinistre-habitation.json</code></p>
+      <p style="margin: 0 0 0 24px; font-size: 13px; line-height: 20px; font-weight: 600">Déclaration de sinistre habitation</p>
+      <p style="margin: 0 0 0 24px; font-size: 13px; line-height: 20px; color: #52605B">3 sections, 3 groupes, 13 champs, 4 règles</p>
+    </div>
+    <div style="padding: 8px 12px; display: flex; flex-direction: column; gap: 4px; border-radius: 2px; background: #FCEBE9; color: #B3261E">
+      <p style="margin: 0; display: flex; align-items: center; gap: 8px; font-size: 13px; line-height: 20px; font-weight: 600"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: currentColor; "><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3.75"/><circle cx="8" cy="10.75" r="0.75" fill="currentColor" stroke="none"/></svg><span>1 problème à corriger après l'import</span></p>
+      <ul style="margin: 0; padding: 0 0 0 24px; list-style: none; font-size: 13px; line-height: 20px;"><li>3.1 Coordonnées du tiers : sa règle utilise <code style="font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 13px">unTiersEstImplique</code>, absent du fichier.</li></ul>
+    </div>
+    <p style="margin: 0; font-size: 13px; line-height: 20px; text-wrap: pretty;">Le formulaire en cours sera remplacé. Il restera disponible dans Historique.</p>
+    <div style="margin-top: 8px; display: flex; justify-content: flex-end; gap: 8px"><button type="button" style="box-sizing: border-box; display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 2px; font-size: 13px; line-height: 20px; font-weight: 600; white-space: nowrap; border: 1px solid #75837E; background: #FFFFFF; cursor: pointer;"><span>Annuler</span></button><button type="button" style="box-sizing: border-box; display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 2px; font-size: 13px; line-height: 20px; font-weight: 600; white-space: nowrap; border: 1px solid #0B6B57; background: #0B6B57; color: #FFFFFF; cursor: pointer;"><span>Remplacer</span></button></div>
+  </section>
+    </div>
+  </div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1592,"height":560}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
