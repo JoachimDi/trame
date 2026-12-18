@@ -1,0 +1,40 @@
+.topBar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 56px;
+  padding: 0 16px;
+  background: var(--trame-surface);
+  border-bottom: 1px solid var(--trame-filet);
+}
+
+.columns {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 560px minmax(380px, 1fr) 340px;
+  /* Une seule ligne, limitée à la hauteur disponible : ce sont les colonnes qui défilent. */
+  grid-template-rows: minmax(0, 1fr);
+}
+
+.colLeft,
+.colMiddle,
+.colRight {
+  min-width: 0;
+  overflow: auto;
+}
+
+.colLeft {
+  background: var(--trame-surface);
+  border-right: 1px solid var(--trame-filet);
+}
+
+.colMiddle {
+  background: var(--trame-fond);
+}
+
+.colRight {
+  background: var(--trame-surface);
+  border-left: 1px solid var(--trame-filet);
+}
