@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Trame, formulaire vide</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&amp;family=Public+Sans:wght@400;600;700;800&amp;display=swap">
+<style>
+body { margin: 0; }
+button, input, select, textarea { font-family: inherit; color: inherit; letter-spacing: inherit; }
+select, input[type="radio"], input[type="checkbox"] { -webkit-appearance: none; appearance: none; }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #1B4DD1; outline-offset: 2px; }
+</style>
+</helmet>
+<div style="width: 1440px; height: 900px; box-sizing: border-box; overflow: hidden; display: flex; flex-direction: column; background: #EDF1EF; color: #17211E; font-family: 'Public Sans', 'Libre Franklin', Arial, sans-serif; font-size: 13px; line-height: 20px;">
+<header style="flex: none; box-sizing: border-box; height: 56px; display: flex; align-items: center; gap: 12px; padding: 0 16px; background: #FFFFFF; border-bottom: 1px solid #CBD3D0">
+  <span style="font-size: 14px; line-height: 20px; font-weight: 800">Trame</span>
+  <span aria-hidden="true" style="flex: none; width: 1px; height: 24px; background: #CBD3D0"></span>
+  <h1 style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 600"><button type="button" aria-label="Formulaire sans titre, modifier le titre" style="box-sizing: border-box; display: flex; align-items: center; border: 0; background: transparent; border-radius: 2px; cursor: pointer; white-space: nowrap; height: 32px; padding: 0 8px; gap: 8px; font-size: 14px; line-height: 20px; font-weight: 600"><span>Formulaire sans titre</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #52605B; "><path d="M10.5 3l2.5 2.5L6 12.5l-3 .5.5-3z"></path></svg></button></h1>
+  <span aria-hidden="true" style="flex: none; width: 1px; height: 24px; background: #CBD3D0"></span>
+  <div style="display: flex; align-items: center; gap: 4px">
+    <button type="button" disabled="{{ true }}" style="box-sizing: border-box; display: flex; align-items: center; border: 0; background: transparent; border-radius: 2px; cursor: pointer; white-space: nowrap; height: 32px; padding: 0 8px; gap: 4px; font-size: 13px; line-height: 20px; color: #52605B; cursor: not-allowed;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #75837E; "><path d="M5.5 3L2.5 6l3 3M2.5 6H10a3.5 3.5 0 010 7H6"></path></svg><span>Annuler</span></button>
+    <button type="button" disabled="{{ true }}" style="box-sizing: border-box; display: flex; align-items: center; border: 0; background: transparent; border-radius: 2px; cursor: pointer; white-space: nowrap; height: 32px; padding: 0 8px; gap: 4px; font-size: 13px; line-height: 20px; color: #52605B; cursor: not-allowed;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #75837E; "><path d="M10.5 3l3 3-3 3M13.5 6H6a3.5 3.5 0 000 7h4"></path></svg><span>Rétablir</span></button>
+    <button type="button" style="box-sizing: border-box; display: flex; align-items: center; border: 0; background: transparent; border-radius: 2px; cursor: pointer; white-space: nowrap; height: 32px; padding: 0 8px; gap: 4px; font-size: 13px; line-height: 20px;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #52605B; "><circle cx="8" cy="8" r="5.5"></circle><path d="M8 5v3.25l2.25 1.25"></path></svg><span>Historique</span></button>
+  </div>
+  <span aria-hidden="true" style="margin-left: auto"></span>
+  <div style="display: flex; align-items: center; gap: 8px; margin-left: 4px"><button type="button" style="box-sizing: border-box; display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 2px; font-size: 13px; line-height: 20px; font-weight: 600; white-space: nowrap; border: 1px solid #75837E; background: #FFFFFF; cursor: pointer;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: currentColor; "><path d="M8 2.5v7M5 6.5l3 3 3-3M2.5 10.5v3h11v-3"></path></svg><span>Importer</span></button><button type="button" disabled="{{ true }}" style="box-sizing: border-box; display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border: 1px solid #CBD3D0; border-radius: 2px; background: #EDF1EF; font-size: 13px; line-height: 20px; font-weight: 600; color: #52605B; cursor: not-allowed;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #75837E; "><path d="M8 9.5v-7M5 5.5l3-3 3 3M2.5 10.5v3h11v-3"></path></svg><span>Exporter</span></button></div>
+</header>
+<main style="flex: none; height: 844px; display: flex">
+<div style="flex: none; box-sizing: border-box; width: 560px; height: 844px; display: flex; flex-direction: column; background: #FFFFFF; border-right: 1px solid #CBD3D0">
+  <section aria-label="Palette" style="flex: none; box-sizing: border-box; height: 137px; display: flex; border-bottom: 1px solid #CBD3D0">
+    <div style="flex: none; box-sizing: border-box; width: 112px; border-right: 1px solid #CBD3D0">
+      <div style="box-sizing: border-box; height: 32px; padding: 0 12px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #CBD3D0"><h2 style="margin: 0; font-size: 13px; line-height: 20px; font-weight: 600; color: #52605B">Conteneurs</h2></div>
+      <ul style="list-style: none; margin: 0; padding: 0">
+    <li><button type="button" style="box-sizing: border-box; display: flex; align-items: center; border: 0; background: transparent; border-radius: 2px; cursor: pointer; white-space: nowrap; width: 100%; height: 52px; padding: 0; flex-direction: column; justify-content: center; gap: 4px; font-size: 13px; line-height: 20px; border-radius: 0; border-bottom: 1px solid #CBD3D0; cursor: grab"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #52605B; "><path d="M2.5 3h11"></path><rect x="2.5" y="6" width="11" height="7.5"></rect></svg><span>Section</span></button></li>
+    <li><button type="button" style="box-sizing: border-box; display: flex; align-items: center; border: 0; background: transparent; border-radius: 2px; cursor: pointer; white-space: nowrap; width: 100%; height: 52px; padding: 0; flex-direction: column; justify-content: center; gap: 4px; font-size: 13px; line-height: 20px; border-radius: 0; cursor: grab"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #52605B; "><path d="M2.5 5V2.5H5M11 2.5h2.5V5M13.5 11v2.5H11M5 13.5H2.5V11"></path><path d="M5.5 6.5h5M5.5 9.5h5"></path></svg><span>Groupe</span></button></li>
+      </ul>
+    </div>
+    <div style="flex: 1 1 0; min-width: 0">
+      <div style="box-sizing: border-box; height: 32px; padding: 0 12px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #CBD3D0"><h2 style="margin: 0; font-size: 13px; line-height: 20px; font-weight: 600; color: #52605B">Champs</h2><span style="font-size: 13px; line-height: 20px; color: #52605B">Glissez, ou cliquez pour ajouter</span></div>
+      <ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr))">
+    <li><button type="button" style="box-sizing: border-box; display: flex; align-items: center; border: 0; background: transparent; border-radius: 2px; cursor: pointer; white-space: nowrap; width: 100%; height: 52px; padding: 0; flex-direction: column; justify-content: center; gap: 4px; font-size: 13px; line-height: 20px; border-radius: 0; border-bottom: 1px solid #CBD3D0; cursor: grab"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #52605B; "><path d="M3.5 5V3h9v2M8 3v10M6 13h4"></path></svg><span>Texte</span></button></li>
+    <li><button type="button" style="box-sizing: border-box; display: flex; align-items: center; border: 0; background: transparent; border-radius: 2px; cursor: pointer; white-space: nowrap; width: 100%; height: 52px; padding: 0; flex-direction: column; justify-content: center; gap: 4px; font-size: 13px; line-height: 20px; border-radius: 0; border-left: 1px solid #CBD3D0; border-bottom: 1px solid #CBD3D0; cursor: grab"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #52605B; "><path d="M2.5 4h11M2.5 8h11M2.5 12h6.5"></path></svg><span>Zone de texte</span></button></li>
+    <li><button type="button" style="box-sizing: border-box; display: flex; align-items: center; border: 0; background: transparent; border-radius: 2px; cursor: pointer; white-space: nowrap; width: 100%; height: 52px; padding: 0; flex-direction: column; justify-content: center; gap: 4px; font-size: 13px; line-height: 20px; border-radius: 0; border-left: 1px solid #CBD3D0; border-bottom: 1px solid #CBD3D0; cursor: grab"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #52605B; "><path d="M6.5 2.5l-1.5 11M11 2.5l-1.5 11M3 6h10.5M2.5 10H13"></path></svg><span>Nombre</span></button></li>
+    <li><button type="button" style="box-sizing: border-box; display: flex; align-items: center; border: 0; background: transparent; border-radius: 2px; cursor: pointer; white-space: nowrap; width: 100%; height: 52px; padding: 0; flex-direction: column; justify-content: center; gap: 4px; font-size: 13px; line-height: 20px; border-radius: 0; border-left: 1px solid #CBD3D0; border-bottom: 1px solid #CBD3D0; cursor: grab"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #52605B; "><rect x="2" y="3.5" width="12" height="9"></rect><path d="M2.5 4.5L8 9l5.5-4.5"></path></svg><span>E-mail</span></button></li>
+    <li><button type="button" style="box-sizing: border-box; display: flex; align-items: center; border: 0; background: transparent; border-radius: 2px; cursor: pointer; white-space: nowrap; width: 100%; height: 52px; padding: 0; flex-direction: column; justify-content: center; gap: 4px; font-size: 13px; line-height: 20px; border-radius: 0; cursor: grab"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #52605B; "><rect x="2.5" y="3.5" width="11" height="10"></rect><path d="M2.5 7h11M5.5 2v3M10.5 2v3"></path></svg><span>Date</span></button></li>
+    <li><button type="button" style="box-sizing: border-box; display: flex; align-items: center; border: 0; background: transparent; border-radius: 2px; cursor: pointer; white-space: nowrap; width: 100%; height: 52px; padding: 0; flex-direction: column; justify-content: center; gap: 4px; font-size: 13px; line-height: 20px; border-radius: 0; border-left: 1px solid #CBD3D0; cursor: grab"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #52605B; "><rect x="2" y="4" width="12" height="8"></rect><path d="M8.5 7.25l1.75 1.75L12 7.25M4 8h2.5"></path></svg><span>Liste déroulante</span></button></li>
+    <li><button type="button" style="box-sizing: border-box; display: flex; align-items: center; border: 0; background: transparent; border-radius: 2px; cursor: pointer; white-space: nowrap; width: 100%; height: 52px; padding: 0; flex-direction: column; justify-content: center; gap: 4px; font-size: 13px; line-height: 20px; border-radius: 0; border-left: 1px solid #CBD3D0; cursor: grab"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #52605B; "><circle cx="8" cy="8" r="5.5"></circle><circle cx="8" cy="8" r="2" fill="currentColor" stroke="none"></circle></svg><span>Boutons radio</span></button></li>
+    <li><button type="button" style="box-sizing: border-box; display: flex; align-items: center; border: 0; background: transparent; border-radius: 2px; cursor: pointer; white-space: nowrap; width: 100%; height: 52px; padding: 0; flex-direction: column; justify-content: center; gap: 4px; font-size: 13px; line-height: 20px; border-radius: 0; border-left: 1px solid #CBD3D0; cursor: grab"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #52605B; "><rect x="2.5" y="2.5" width="11" height="11"></rect><path d="M5 8l2.25 2.25L11 6"></path></svg><span>Case à cocher</span></button></li>
+      </ul>
+    </div>
+  </section>
+  <section aria-label="Structure" style="flex: none; height: 707px; display: flex; flex-direction: column">
+  <h2 style="flex: none; box-sizing: border-box; height: 40px; margin: 0; padding: 0 16px; display: flex; align-items: center; font-size: 13px; line-height: 20px; font-weight: 700; border-bottom: 1px solid #CBD3D0">Structure</h2>
+  <div style="flex: 1 1 auto; box-sizing: border-box; padding: 16px">
+    <div style="box-sizing: border-box; height: 100%; padding: 24px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; border: 1px dashed #75837E; border-radius: 2px">
+      <h3 style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 700">Le formulaire est vide</h3>
+      <p style="margin: 0; font-size: 13px; line-height: 20px; text-wrap: pretty;">Glissez un élément de la palette ici, ou cliquez sur un élément pour l'ajouter.</p>
+      <p style="margin: 0; font-size: 13px; line-height: 20px; text-wrap: pretty; color: #52605B;">Un champ ajouté seul est placé dans une nouvelle section.</p>
+      <div style="margin-top: 12px; display: flex; gap: 8px"><button type="button" style="box-sizing: border-box; display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 2px; font-size: 13px; line-height: 20px; font-weight: 600; white-space: nowrap; border: 1px solid #0B6B57; background: #0B6B57; color: #FFFFFF; cursor: pointer;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: currentColor; "><path d="M8 3v10M3 8h10"></path></svg><span>Ajouter une section</span></button><button type="button" style="box-sizing: border-box; display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 2px; font-size: 13px; line-height: 20px; font-weight: 600; white-space: nowrap; border: 1px solid #75837E; background: #FFFFFF; cursor: pointer;"><span>Ouvrir l'exemple</span></button></div>
+    </div>
+  </div>
+  </section>
+</div>
+<section aria-label="Aperçu" style="flex: none; box-sizing: border-box; width: 540px; height: 844px; display: flex; flex-direction: column; background: #EDF1EF">
+  <div style="flex: none; box-sizing: border-box; height: 40px; display: flex; align-items: center; padding: 0 8px 0 16px; border-bottom: 1px solid #CBD3D0">
+    <h2 style="margin: 0 12px 0 0; font-size: 13px; line-height: 20px; font-weight: 700">Aperçu</h2>
+    <div role="tablist" aria-label="Vue de l'aperçu" style="display: flex">
+      <button type="button" role="tab" aria-selected="true" style="box-sizing: border-box; height: 40px; padding: 2px 12px 0; border: 0; background: transparent; cursor: pointer; white-space: nowrap; font-size: 13px; line-height: 20px; font-weight: 600; border-bottom: 2px solid #0B6B57">Formulaire</button>
+      <button type="button" role="tab" aria-selected="false" style="box-sizing: border-box; height: 40px; padding: 2px 12px 0; border: 0; background: transparent; cursor: pointer; white-space: nowrap; font-size: 13px; line-height: 20px; color: #52605B; border-bottom: 2px solid transparent">Schéma JSON</button>
+    </div>
+    <button type="button" aria-expanded="true" aria-label="Replier l'aperçu" style="box-sizing: border-box; display: flex; align-items: center; border: 0; background: transparent; border-radius: 2px; cursor: pointer; white-space: nowrap; height: 28px; margin-left: auto; padding: 0 8px; gap: 4px; font-size: 13px; line-height: 20px;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="flex: none; display: block; color: #52605B; "><rect x="2.5" y="3" width="11" height="10"></rect><path d="M6 3v10M11 6.25L9.25 8 11 9.75"></path></svg><span>Replier</span></button>
+  </div>
+  <div style="flex: none; box-sizing: border-box; height: 804px; padding: 0 24px">
+    <div style="box-sizing: border-box; height: 804px; padding: 32px 32px 0 24px; display: flex; flex-direction: column; gap: 16px; background: #FFFFFF; border-left: 1px solid #CBD3D0; border-right: 1px solid #CBD3D0">
+      <h3 style="margin: 0; padding-bottom: 12px; border-bottom: 2px solid #17211E; font-size: 20px; line-height: 28px; font-weight: 700">Formulaire sans titre</h3>
+      <p style="margin: 0; font-size: 16px; line-height: 24px; color: #52605B; text-wrap: pretty">Les éléments ajoutés dans la structure apparaissent ici, tels que les verra la personne qui remplit le formulaire.</p>
+    </div>
+  </div>
+</section>
+<section aria-label="Propriétés" style="flex: none; box-sizing: border-box; width: 340px; height: 844px; display: flex; flex-direction: column; background: #FFFFFF; border-left: 1px solid #CBD3D0">
+  <h2 style="flex: none; box-sizing: border-box; height: 40px; margin: 0; padding: 0 16px; display: flex; align-items: center; font-size: 13px; line-height: 20px; font-weight: 700; border-bottom: 1px solid #CBD3D0">Propriétés</h2>
+  <p style="margin: 0; padding: 16px; font-size: 13px; line-height: 20px; color: #52605B; text-wrap: pretty">Sélectionnez un élément de la structure pour régler ses propriétés.</p>
+</section>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

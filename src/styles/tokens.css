@@ -1,0 +1,18 @@
+:root {
+    --trame-fond: #EDF1EF;
+    --trame-surface: #FFFFFF;
+    --trame-texte: #17211E;
+    --trame-texte-2: #52605B;
+    --trame-filet: #CBD3D0;
+    --trame-bordure-champ: #75837E;
+    --trame-accent: #0B6B57;
+    --trame-accent-survol: #08503F;
+    --trame-selection: #DCEFE9;
+    --trame-regle: #6A3FA0;
+    --trame-regle-fond: #EFE8F8;
+    --trame-erreur: #B3261E;
+    --trame-erreur-fond: #FCEBE9;
+    --trame-focus: #1B4DD1;
+    --trame-voile: rgba(23, 33, 30, 0.4);
+    --trame-ombre: 0 4px 12px rgba(23, 33, 30, 0.28);
+}
