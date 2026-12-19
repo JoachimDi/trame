@@ -39,13 +39,16 @@ describe("exampleForm", () => {
     });
 
     it('Les identifiants techniques sont uniques', () => {
-        const nodeIds = Object.keys(exampleForm.nodes);
-        const technicalIds = Object.entries(exampleForm.nodes).map(node => node[1].id);
-        const idsWithMoreThanOneOcc = nodeIds.filter(nodeId => technicalIds.filter(id => nodeId === id).length > 1);
+        const technicalIds = Object.entries(exampleForm.nodes).map(node => node[1].name);
+        const idsWithMoreThanOneOcc = technicalIds.filter(id => hasMoreThanOneOcc(id, technicalIds));
         expect(idsWithMoreThanOneOcc).toEqual([]);
     })
 
 })
+
+const hasMoreThanOneOcc = function (id: string, ids: string[]): boolean {
+    return ids.filter(paramId => paramId === id).length > 1;
+}
 
 function nodeIdsAndReferenceIdFromExampleForm() {
     const nodeIds = Object.keys(exampleForm.nodes);
