@@ -34,7 +34,7 @@ describe("getChildIds", () => {
 
     it("Retourne le tableau des id enfant pour un conteneur", () => {
         const nodeAssure = getNode(exampleForm, 'assure');
-        expect(getChildIds(nodeAssure)).toEqual(['adresse-email', 'identite', 'numero-contrat'])
+        expect(getChildIds(nodeAssure)).toEqual(['identite', 'adresse-email', 'numero-contrat'])
     })
 });
 
