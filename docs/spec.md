@@ -8,7 +8,7 @@ Dec 17, 2026 · @Joachim
 
 Ce document rassemble les décisions de conception de Trame qui doivent passer dans le code. Les écrans de référence sont sur le canevas [Trame, éditeur de formulaires](https://claude.ai/artifact/Xu33c1UvS5whRrTj5SBN8G) : 20 planches réparties sur 7 pages. Le canevas fait foi pour l’apparence, ce document pour le comportement.
 
-Le fichier `declaration-de-sinistre-habitation.json` est l’export complet du formulaire d’exemple. Il sert de jeu de test pour l’import, l’export et la validation.
+Le fichier `declaration-de-sinistre-habitation.json`, export complet du formulaire d’exemple, n’existe pas encore. Il sera produit au jalon 5 par la fonction d’export, à partir de `src/domain/example.ts`, et servira de jeu de test pour l’import, l’export et la validation.
 
 Hors périmètre, selon le brief : connexion, page d’accueil, tableau de bord, liste de formulaires, galerie de modèles, partage, avatars, statistiques, éditeur de thème, mode sombre, assistant IA.
 
@@ -192,7 +192,7 @@ Avec « est parmi » : `"operateur": "estParmi", "valeurs": ["vol", "incendie"]`
 - En 2020-12, `format` n’est qu’une indication par défaut : activer sa vérification dans le validateur (ajv-formats côté Angular).
 - Les dates sont exportées en ISO (`2026-12-03`) et affichées en `03/12/2026`.
 - Le schéma tolère les valeurs d’un champ masqué. C’est le formulaire qui les retire à l’envoi.
-- Le fichier d’exemple passe la validation 2020-12 (jsonschema, Python). La réponse saisie dans l’aperçu est acceptée. Huit cas invalides sont refusés : vol sans circonstances, vol sans dépôt de plainte, dégât des eaux sans origine, tiers sans nom, nom de plus de 80 caractères, type inconnu, montant négatif, date au format `03/12/2026`.
+- Au jalon 5, le fichier d’exemple exporté doit passer un validateur JSON Schema 2020-12. La réponse saisie dans l’aperçu est acceptée. Huit cas invalides sont refusés : vol sans circonstances, vol sans dépôt de plainte, dégât des eaux sans origine, tiers sans nom, nom de plus de 80 caractères, type inconnu, montant négatif, date au format `03/12/2026`.
 
 ## Import
 
