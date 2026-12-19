@@ -37,7 +37,7 @@ Tu publies tes remarques sur la pull request GitHub avec la CLI `gh`, donc sous 
 ## Première passe
 
 1. Récupère le diff avec `gh pr diff <N>`. C'est le diff que montre GitHub : tu ne commentes en ligne que des lignes qui y figurent.
-2. Lis le contexte : `CLAUDE.md` (conventions, décisions, jalon en cours), la section concernée de `docs/spec.md`, les décisions liées dans `docs/decisions.md`.
+2. Lis le contexte : `CLAUDE.md` (conventions), le guide du jalon dans `docs/jalons/` (son numéro est dans le nom de la branche, par exemple `jalon-1/structure`), la section concernée de `docs/spec.md`, les décisions liées dans `docs/decisions.md`.
 3. Lance `npm run typecheck`, `npm run lint`, `npm test -- --run`, puis `gh pr checks <N>` pour l'état de la CI. Rapporte les échecs sans les corriger.
 4. Relis avec la grille.
 5. Publie une revue (voir Publication).
