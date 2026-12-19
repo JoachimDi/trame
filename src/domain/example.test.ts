@@ -16,28 +16,31 @@ describe("exampleForm", () => {
 
     it('Chaque élément est référencé une seule fois', () => {
         const {nodeIds, referenceIds} = nodeIdsAndReferenceIdFromExampleForm();
-        const idsWithMoreThanOneOcc = referenceIds.filter(id => nodeIds.filter(nodeId => nodeId === id).length > 1);
+        const idsWithMoreThanOneOcc = nodeIds.filter(nodeId => {
+            const correspondingRef = referenceIds.filter(id => nodeId === id);
+            return correspondingRef.length > 1 || correspondingRef.length === 0;
+        });
         expect(idsWithMoreThanOneOcc).toEqual([]);
     });
 
     it('rootIds ne contient que des sections', () => {
         const rootIds = [...exampleForm.rootIds];
         const sectionIds = Object.entries(exampleForm.nodes)
-            .filter(node => (node[1] as FormNode).kind === 'section')
+            .filter(node => node[1].kind === 'section')
             .map(node => node[0]);
         expect(rootIds.sort()).toEqual(sectionIds.sort());
     });
 
     it('Chaque élément est rangé sous sa propre clé', () => {
         const nodeWereKeyIsNotId = Object.entries(exampleForm.nodes)
-            .filter(node => node[0] !== (node[1] as FormNode).id)
+            .filter(node => node[0] !== node[1].id)
             .map(node => node[0]);
         expect(nodeWereKeyIsNotId).toEqual([]);
     });
 
     it('Les identifiants techniques sont uniques', () => {
         const nodeIds = Object.keys(exampleForm.nodes);
-        const technicalIds = Object.entries(exampleForm.nodes).map(node => (node[1] as FormNode).name);
+        const technicalIds = Object.entries(exampleForm.nodes).map(node => node[1].id);
         const idsWithMoreThanOneOcc = nodeIds.filter(nodeId => technicalIds.filter(id => nodeId === id).length > 1);
         expect(idsWithMoreThanOneOcc).toEqual([]);
     })
